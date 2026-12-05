@@ -1,0 +1,75 @@
+{
+  "generated": "2026-12-05T08:03:20.357Z",
+  "changes": {
+    "since": "2026-12-04T21:00:20.521Z",
+    "hours": 11,
+    "added": 7,
+    "removed": 5,
+    "streamChanged": 6,
+    "total": 710
+  },
+  "excluded": {
+    "noChannel": 2294,
+    "noCategory": 5283,
+    "notHttps": 3343,
+    "language": 1794,
+    "source_unknown": 1248,
+    "needsHeaders": 812,
+    "excludedCategory": 1404,
+    "source_denied": 424,
+    "closed": 96,
+    "blocklist": 3
+  },
+  "health": {
+    "checked": 1733,
+    "ok": 1559,
+    "fail": {
+      "http_400": 17,
+      "network": 41,
+      "variant_404": 22,
+      "segment_404": 5,
+      "not_m3u8": 9,
+      "http_504": 7,
+      "http_404": 17,
+      "http_403": 35,
+      "segment_403": 16,
+      "variant_empty": 1,
+      "variant_502": 1,
+      "http_503": 1,
+      "http_500": 1,
+      "http_502": 1
+    }
+  },
+  "byCategory": {
+    "Sports": 79,
+    "News": 68,
+    "Animations": 122,
+    "Sitcoms": 66,
+    "Movies": 133,
+    "TV Series": 139,
+    "Music": 103
+  },
+  "epgChannels": 477,
+  "guides": {
+    "Pluto TV": 280,
+    "Samsung TV Plus": 142,
+    "Plex": 32,
+    "Roku": 9,
+    "Pluto TV (by name)": 2,
+    "i.mjh.nz au/Adelaide/epg": 1,
+    "i.mjh.nz Plex/au": 1,
+    "i.mjh.nz Plex/gb": 2,
+    "i.mjh.nz Plex/fr": 1,
+    "i.mjh.nz PlutoTV/dk": 1,
+    "i.mjh.nz PlutoTV/gb": 2,
+    "i.mjh.nz PlutoTV/es": 1,
+    "i.mjh.nz Roku/all": 2,
+    "i.mjh.nz SamsungTVPlus/us": 1
+  },
+  "castTitles": 311,
+  "langFix": {
+    "relabeled": 7,
+    "droppedGuides": 20
+  },
+  "regionKnown": 285
+}
